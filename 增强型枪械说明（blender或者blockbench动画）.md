@@ -64,7 +64,7 @@
 
 > 示例："accuracyCrawlFactor": 0.5
 
-> 玩家在坐下时对子弹散射的影响[乘法]
+> 玩家在趴下时对子弹散射的影响[乘法]
 
 * accuracyAimFactor
 
