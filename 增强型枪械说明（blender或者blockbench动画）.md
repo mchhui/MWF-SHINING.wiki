@@ -127,15 +127,15 @@
 
 > 可以自定义对应动画阶段的音效，对应postLoad
 
-* weaponPreUnoad
+* weaponPreUnload
 
 > 可以自定义对应动画阶段的音效，对应preUnload
 
-* weaponUnoad
+* weaponUnload
 
 > 可以自定义对应动画阶段的音效，对应unload
 
-* weaponPostUnoad
+* weaponPostUnload
 
 > 可以自定义对应动画阶段的音效，对应postUnload
 ## 渲染配置[render]
