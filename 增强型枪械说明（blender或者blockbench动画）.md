@@ -64,7 +64,7 @@
 
 > 示例："accuracyCrawlFactor": 0.5
 
-> 玩家在趴下时对子弹散射的影响[乘法]
+> 玩家在坐下时对子弹散射的影响[乘法]
 
 * accuracyAimFactor
 
@@ -205,8 +205,11 @@
 >>`showPart`--用于控制安装配件时显示的模型part，参数
 >>[对应的模型part]----数据类型string
 
->>`bingding`--用于控制安装配件时基于的模型part，参数
+>>`binding`--用于控制安装配件时基于的模型part，参数
 >>[对应的模型part]----数据类型string
+
+>>`attachmentGuiOffset`--当binding的part不是gunModel时，控制该配件点位的偏移，参数
+>>`x`, `y`, `z`----数据类型float
 
 >>`renderInsideSightModel`--使用倍镜时，是否渲染倍镜内部模型，参数
 >>[`true`, `false`]----数据类型Boolean
